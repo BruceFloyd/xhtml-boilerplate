@@ -1,1 +1,1 @@
-DD_belatedPNG.fix('#x');
+DD_belatedPNG.fix('img');
